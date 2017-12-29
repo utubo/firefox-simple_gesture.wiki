@@ -1,8 +1,6 @@
-# Simple Gesture Tips
+# Custom gesture sample
 
-## Custom gesture sample
-
-### Search selected text in a new Tab
+## Search selected text in a new Tab
 ```
 var query = 'q=' + encodeURIComponent(getSelection().toString);
 var newTabUrl = 'https://www.google.com/search?' + query;
@@ -10,7 +8,7 @@ var newTabUrl = 'https://www.google.com/search?' + query;
 newTabUrl;
 ```
 
-### Open Simple-Gesture's settings page.
+## Open Simple-Gesture's settings page.
 Select `Open URL in a new tab.`
 and set URL `options.html`.
 

@@ -6,6 +6,7 @@
 ```
 var query = 'q=' + encodeURIComponent(getSelection().toString);
 var newTabUrl = 'https://www.google.com/search?' + query;
-newTabUrl; // If the last evaluated statement is URL then Simple-Gesture opens it in a new tab.
+// If the last evaluated statement is URL then Simple-Gesture opens it in a new tab.
+newTabUrl;
 ```
 

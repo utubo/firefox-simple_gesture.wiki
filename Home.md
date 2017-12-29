@@ -1,6 +1,10 @@
 # Simple Gesture Tips
 
-## Custom gesture script sample
+## Custom gesture sample
+
+### Open Simple-Gesture's settings page.
+Select `Open URL in a new tab.`
+and set URL `option.html`.
 
 ### Search selected text in a new Tab
 ```

@@ -4,7 +4,7 @@
 
 ### Open Simple-Gesture's settings page.
 Select `Open URL in a new tab.`
-and set URL `option.html`.
+and set URL `options.html`.
 
 ### Search selected text in a new Tab
 ```

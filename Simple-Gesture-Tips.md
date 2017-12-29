@@ -8,7 +8,7 @@ var newTabUrl = 'https://www.google.com/search?' + query;
 newTabUrl;
 ```
 
-## Open Simple-Gesture's settings page.
+## Open Simple-Gesture's settings page
 Select `Open URL in a new tab.`
 and set URL `options.html`.
 

@@ -1,4 +1,4 @@
-# Sample custom gesture
+# Sample custom-gestures
 
 ## Search selected text in a new Tab
 ```

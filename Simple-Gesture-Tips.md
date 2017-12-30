@@ -24,13 +24,12 @@ newTab;
 
 ## Show URL and open target link in current tab.
 ```
-let target = SimpleGesture.target;
-while (target && !target.href) {
-  target = target.parentNode;
-}
-if (target.href && confirm('Open\n' + target.href)) {
-  // You can use "location.href" to open url in current tab. :)
-  location.href = target.href;
+for (let target = SimpleGesture.target; target; target = target.parentNode) {
+  if (target.href && confirm('Open\n' + target.href)) {
+    // You can use "location.href" to open url in current tab. :)
+    location.href = target.href;
+    return;
+  }
 }
 ```
 

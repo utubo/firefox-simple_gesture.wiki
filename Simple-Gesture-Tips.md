@@ -3,9 +3,9 @@
 ## Search selected text in a new tab
 ```
 const query = 'q=' + encodeURIComponent(getSelection().toString);
-const newTab = { url: ('https://www.google.com/search?' + query) };
 // If the last evaluated statement has 'url' property,
 // then Simple-Gesture opens it in a new tab.
+const newTab = { url: ('https://www.google.com/search?' + query) };
 newTab;
 ```
 

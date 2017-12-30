@@ -8,6 +8,11 @@ var newTabUrl = 'https://www.google.com/search?' + query;
 newTabUrl;
 ```
 
+Next version may change last evaluted statement to this.
+```
+{ url: newTabUrl; }
+```
+
 ## Open link in a new tab
 ```
 // You can use "SimpleGesture.target" to get the gesture target.

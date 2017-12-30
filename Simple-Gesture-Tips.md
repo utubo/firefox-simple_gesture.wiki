@@ -9,7 +9,7 @@ var newTab = { url: ('https://www.google.com/search?' + query) };
 newTab;
 ```
 
-## Open link in background.
+## Open link in background
 ```
 // You can use "SimpleGesture.target" to get the gesture target.
 let target = SimpleGesture.target;

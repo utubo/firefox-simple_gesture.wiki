@@ -3,9 +3,9 @@
 ## 選択したテキストをgoogleで検索する
 ```
 const query = 'q=' + encodeURIComponent(getSelection().toString);
-const newTab = { url: ('https://www.google.com/search?' + query) };
 // 最後に評価された式の結果に「url」というプロパティがある場合、
 // 新しいタブでそのURLを開きます。
+const newTab = { url: ('https://www.google.com/search?' + query) };
 newTab;
 ```
 

@@ -14,7 +14,7 @@ newTab;
 // 「SimpleGesture.target」でジェスチャの起点の要素を取得できます。
 let target = SimpleGesture.target;
 while (target && !target.href) {
-  target = target.parentNode;
+  target = target.parentNode; // 親がAタグかもしれないので探す
 }
 // URLの他に、「active: false」を指定すると、バックグラウンドで開きます。
 const newTab = target && { url: target.href, active: false } || null;

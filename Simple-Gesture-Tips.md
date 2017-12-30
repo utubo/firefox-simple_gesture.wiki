@@ -22,6 +22,18 @@ const newTab = target && { url: target.href, active: false } || null;
 newTab;
 ```
 
+## Show URL and open target link in current tab.
+```
+let target = SimpleGesture.target;
+while (target && !target.href) {
+  target = target.parentNode;
+}
+if (target.href && confirm('Open\n' + target.href)) {
+  // You can use "location.href" to open url in current tab. :)
+  location.href = target.href;
+}
+```
+
 ## Open Simple-Gesture's settings page
 Select `Open URL in a new tab.`
 and set URL `options.html`.

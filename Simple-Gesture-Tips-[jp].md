@@ -1,6 +1,6 @@
 # カスタムジェスチャの例
 
-## 選択したテキストをgoogleで検索する
+## 選択中の文字列をgoogleで検索する
 ```
 const query = 'q=' + encodeURIComponent(getSelection().toString);
 // 最後に評価された式の結果に「url」というプロパティがある場合、

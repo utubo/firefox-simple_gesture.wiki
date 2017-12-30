@@ -11,7 +11,7 @@ newTab;
 
 ## リンクをバックグラウンドで開く
 ```
-// 「SimpleGesture.target」でジェスチャの起点のノードを取得できます。
+// 「SimpleGesture.target」でジェスチャの起点の要素を取得できます。
 let target = SimpleGesture.target;
 while (target && !target.href) {
   target = target.parentNode;

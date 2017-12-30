@@ -4,7 +4,8 @@
 ```
 var query = 'q=' + encodeURIComponent(getSelection().toString);
 var newTab = { url: ('https://www.google.com/search?' + query) };
-// If the last evaluated statement has 'url' property, then Simple-Gesture opens it in a new tab.
+// If the last evaluated statement has 'url' property,
+// then Simple-Gesture opens it in a new tab.
 newTab;
 ```
 
@@ -15,7 +16,8 @@ let target = SimpleGesture.target;
 while (target && !target.href) {
   target = target.parentNode;
 }
-// If the last evaluated statement's 'active' property is false, then Simple-Gesture opens it in background.
+// If the last evaluated statement's 'active' property is false,
+// then Simple-Gesture opens it in background.
 const newTab = target && { url: target.href, active: false } || null;
 newTab;
 ```

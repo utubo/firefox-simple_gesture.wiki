@@ -36,6 +36,6 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 ```
 
 ## Open Simple-Gesture's settings page
-Select `Open URL in a new tab.`
-and set URL `options.html`.
+Select "Open URL in a new tab."
+and set URL "options.html".
 

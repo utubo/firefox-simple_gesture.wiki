@@ -18,7 +18,7 @@ while (target && !target.href) {
 }
 // If the last evaluated statement's 'active' property is false,
 // then Simple-Gesture opens it in background.
-const newTab = target && { url: target.href, active: false } || null;
+const newTab = target ? { url: target.href, active: false } : null;
 newTab;
 ```
 

@@ -17,7 +17,7 @@ while (target && !target.href) {
   target = target.parentNode; // 親がAタグかもしれないので探す
 }
 // 「active: false」を指定すると、バックグラウンドで開きます。
-const newTab = target && { url: target.href, active: false } || null;
+const newTab = target ? { url: target.href, active: false } : null;
 newTab;
 ```
 

@@ -2,7 +2,7 @@
 
 ## Search selected text in a new tab
 ```javascript
-const query = 'q=' + encodeURIComponent(getSelection().toString);
+const query = 'q=' + encodeURIComponent(getSelection().toString());
 /* If the last evaluated statement has 'url' property,
    then Simple-Gesture opens it in a new tab. */
 const newTab = { url: ('https://www.google.com/search?' + query) };

@@ -1,4 +1,4 @@
-code
+=head1 code
 
 let test = 'test';
 alert(test);

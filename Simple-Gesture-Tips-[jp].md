@@ -2,7 +2,7 @@
 
 ## 選択中の文字列をgoogleで検索する
 ```javascript
-const query = 'q=' + encodeURIComponent(getSelection().toString);
+const query = 'q=' + encodeURIComponent(getSelection().toString());
 /* 最後に評価された式の結果に「url」というプロパティがある場合、
    新しいタブでそのURLを開きます。 */
 const newTab = { url: ('https://www.google.com/search?' + query) };

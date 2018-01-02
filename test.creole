@@ -1,0 +1,8 @@
+test
+
+code
+
+{{{
+let test = 'test';
+alert(test);
+}}}

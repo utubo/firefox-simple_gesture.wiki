@@ -1,32 +1,32 @@
 # カスタムジェスチャの例
 
 ## 選択中の文字列をgoogleで検索する
-```
+```javascript
 const query = 'q=' + encodeURIComponent(getSelection().toString);
-// 最後に評価された式の結果に「url」というプロパティがある場合、
-// 新しいタブでそのURLを開きます。
+/* 最後に評価された式の結果に「url」というプロパティがある場合、
+   新しいタブでそのURLを開きます。 */
 const newTab = { url: ('https://www.google.com/search?' + query) };
 newTab;
 ```
 
 ## リンクをバックグラウンドで開く
-```
-// 「SimpleGesture.target」でジェスチャの起点の要素を取得できます。
+```javascript
+/* 「SimpleGesture.target」でジェスチャの起点の要素を取得できます。 */
 let target = SimpleGesture.target;
 while (target && !target.href) {
-  target = target.parentNode; // 親がAタグかもしれないので探す
+  target = target.parentNode; /* 親がAタグかもしれないので探す */
 }
-// 「active: false」を指定すると、バックグラウンドで開きます。
+/* 「active: false」を指定すると、バックグラウンドで開きます。 */
 const newTab = target ? { url: target.href, active: false } : null;
 newTab;
 ```
 
 ## URLを確認してから現在のタブで開く
-```
+```javascript
 for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
   if (target.href) {
     if (confirm('このURLを開きますか?\n' + target.href)) {
-      // 現在のタブで開くならコレでOK!
+      /* 現在のタブで開くならコレでOK! */
       location.href = target.href;
     }
     break;

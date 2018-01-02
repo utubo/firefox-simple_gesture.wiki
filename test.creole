@@ -1,5 +1,6 @@
-=head1 code
+code
 
+{{{
 let test = 'test';
 alert(test);
-
+}}}

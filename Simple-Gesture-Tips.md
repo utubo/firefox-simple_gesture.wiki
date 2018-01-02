@@ -1,33 +1,33 @@
 # Sample custom-gestures
 
 ## Search selected text in a new tab
-```
+```javascript
 const query = 'q=' + encodeURIComponent(getSelection().toString);
-// If the last evaluated statement has 'url' property,
-// then Simple-Gesture opens it in a new tab.
+/* If the last evaluated statement has 'url' property,
+   then Simple-Gesture opens it in a new tab. */
 const newTab = { url: ('https://www.google.com/search?' + query) };
 newTab;
 ```
 
 ## Open target link in background
-```
-// You can use "SimpleGesture.target" to get the gesture target.
+```javascript
+/* You can use "SimpleGesture.target" to get the gesture target. */
 let target = SimpleGesture.target;
 while (target && !target.href) {
   target = target.parentNode;
 }
-// If the last evaluated statement's 'active' property is false,
-// then Simple-Gesture opens it in background.
+/* If the last evaluated statement's 'active' property is false,
+   then Simple-Gesture opens it in background. */
 const newTab = target ? { url: target.href, active: false } : null;
 newTab;
 ```
 
 ## Show URL and open target link in current tab.
-```
+```javascript
 for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
   if (target.href) {
     if (confirm('Are you sure you want to open this URL?\n' + target.href)) {
-      // You can use "location.href" to open url in current tab. :)
+      /* You can use "location.href" to open url in current tab. :) */
       location.href = target.href;
     }
     break;

@@ -2,6 +2,9 @@
 
 ## Search selected text in a new tab
 ```javascript
+/**
+ * @name Search selected text
+ */
 const query = 'q=' + encodeURIComponent(getSelection().toString());
 /* If the last evaluated statement has 'url' property,
    then Simple-Gesture opens it in a new tab. */
@@ -11,6 +14,9 @@ newTab;
 
 ## Open target link in background
 ```javascript
+/**
+ * @name Open in bg
+ */
 /* You can use "SimpleGesture.target" to get the gesture target. */
 let target = SimpleGesture.target;
 while (target && !target.href) {
@@ -24,6 +30,9 @@ newTab;
 
 ## Show URL and open target link in current tab.
 ```javascript
+/**
+ * @name Confirm URL
+ */ 
 for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
   if (target.href) {
     if (confirm('Are you sure you want to open this URL?\n' + target.href)) {

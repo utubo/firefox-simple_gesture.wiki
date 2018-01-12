@@ -2,6 +2,9 @@
 
 ## 選択中の文字列をgoogleで検索する
 ```javascript
+/**
+ * @name 選択中の文字列をググる
+ */
 const query = 'q=' + encodeURIComponent(getSelection().toString());
 /* 最後に評価された式の結果に「url」というプロパティがある場合、
    新しいタブでそのURLを開きます。 */
@@ -11,6 +14,9 @@ newTab;
 
 ## リンクをバックグラウンドで開く
 ```javascript
+/**
+ * @name バックグラウンドで開く
+ */
 /* 「SimpleGesture.target」でジェスチャの起点の要素を取得できます。 */
 let target = SimpleGesture.target;
 while (target && !target.href) {
@@ -23,6 +29,9 @@ newTab;
 
 ## URLを確認してから現在のタブで開く
 ```javascript
+/**
+ * リンクのURLを確認
+ */
 for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
   if (target.href) {
     if (confirm('このURLを開きますか?\n' + target.href)) {

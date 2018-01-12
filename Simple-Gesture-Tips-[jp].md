@@ -30,7 +30,7 @@ newTab;
 ## URLを確認してから現在のタブで開く
 ```javascript
 /**
- * リンクのURLを確認
+ * @name リンクのURLを確認
  */
 for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
   if (target.href) {

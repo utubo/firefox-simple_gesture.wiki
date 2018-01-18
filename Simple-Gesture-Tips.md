@@ -45,7 +45,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 ```
 
 ## (DRAFT on ver.2.3) Input word and open google. 
-u can use `SimpleGesture.exit()` instead of `return` on ver.2.3a1.
+u can use `SimpleGesture.exit()` for exit javascript on ver.2.3a1.
 ```javascript
 /** @name google */
 const q = prompt('Search with Google');

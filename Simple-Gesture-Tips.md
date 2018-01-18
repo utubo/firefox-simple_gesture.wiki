@@ -44,6 +44,16 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
+## (DRAFT on ver.2.3) input word and open google. 
+```javascript
+/** @name google */
+const q = prompt('Search with Google');
+/* (DRAFT) u can use SimpleGesture.exit() for exit javascript. */
+if (!q) SimpleGesture.exit(); 
+const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection().toString());
+{ url: url };
+```
+
 ## Open Simple-Gesture's settings page
 Select "Open URL in a new tab."
 and set URL "options.html".

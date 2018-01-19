@@ -1,4 +1,4 @@
-# Custom gesture script samples
+# Script samples of Custom gesture
 
 ## Search selected text in a new tab
 ```javascript

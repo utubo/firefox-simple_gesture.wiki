@@ -1,6 +1,7 @@
-# Script samples of Custom gesture
+# Custom gesture tips
 
-## Search selected text in a new tab
+## Javascript samples
+### Search selected text in a new tab
 ```javascript
 /**
  * @name Search selected text
@@ -12,7 +13,7 @@ const newTab = { url: ('https://www.google.com/search?' + query) };
 newTab;
 ```
 
-## Open target link in background
+### Open target link in background
 ```javascript
 /**
  * @name Open in bg
@@ -28,7 +29,7 @@ const newTab = target ? { url: target.href, active: false } : null;
 newTab;
 ```
 
-## Show URL and open target link in current tab.
+### Show URL and open target link in current tab.
 ```javascript
 /**
  * @name Confirm URL
@@ -44,12 +45,11 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
-# Custom gesture tips
-## Open Simple-Gesture's settings page
-Select "Open URL in a new tab."
-and set URL "options.html".
+## Other tips
+### Open Simple-Gesture's settings page with custom gesture
+Select `Open URL in a new tab.` and set URL `options.html`.
 
-## (DRAFT on ver.2.3) How to exit javascript
+### (DRAFT on ver.2.3) How to exit javascript
 u can use `SimpleGesture.exit()` for exit javascript.
 ```javascript
 /** @name google */
@@ -58,5 +58,3 @@ if (!q) SimpleGesture.exit();
 const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection().toString());
 { url: url };
 ```
-
-

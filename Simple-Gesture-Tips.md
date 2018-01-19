@@ -49,7 +49,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 Select "Open URL in a new tab."
 and set URL "options.html".
 
-## (DRAFT on ver.2.3) how to exit javascript
+## (DRAFT on ver.2.3) How to exit javascript
 u can use `SimpleGesture.exit()` for exit javascript.
 ```javascript
 /** @name google */

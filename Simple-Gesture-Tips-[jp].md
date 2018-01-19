@@ -48,7 +48,12 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 「URLを新しいタブ開く」を選択して、URLに「options.html」を指定してください。
 
 ## (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
-`SimpleGesture.exit();`でJavascriptを抜けることができます。  
+`SimpleGesture.exit()`でJavascriptを抜けることができます。  
 `return`は｀return not in function.`エラーになります。
 ``` javascript
+/** @name ぐぐる */
+const q = prompt();
+if (!q) SimpleGesture.exit(); 
+const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection().toString());
+{ url: url };
 ```

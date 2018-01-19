@@ -53,7 +53,7 @@ Select `Open URL in a new tab.` and set URL `options.html`.
 You can use `SimpleGesture.exit()` to exit javascript.
 ```javascript
 /** @name google */
-const q = prompt('Search with Google');
+const q = prompt();
 if (!q) SimpleGesture.exit(); 
 const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection().toString());
 { url: url };

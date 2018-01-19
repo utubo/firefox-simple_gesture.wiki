@@ -46,7 +46,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 
 ## その他の小技
 ### カスタムジェスチャでSimpleGestureの設定画面を開く
-「URLを新しいタブ開く」を選択して、URLに「options.html」を指定してください。
+`URLを新しいタブ開く`を選択して、URLに`options.html`を指定してください。
 
 ### (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
 `SimpleGesture.exit()`でJavascriptを抜けることができます。  

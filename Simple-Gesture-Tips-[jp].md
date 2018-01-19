@@ -1,6 +1,7 @@
-# カスタムジェスチャの例
+# カスタムジェスチャ
 
-## 選択中の文字列をgoogleで検索する
+## Javascriptの例
+### 選択中の文字列をgoogleで検索する
 ```javascript
 /**
  * @name 選択中の文字列をググる
@@ -12,7 +13,7 @@ const newTab = { url: ('https://www.google.com/search?' + query) };
 newTab;
 ```
 
-## リンクをバックグラウンドで開く
+### リンクをバックグラウンドで開く
 ```javascript
 /**
  * @name バックグラウンドで開く
@@ -27,7 +28,7 @@ const newTab = target ? { url: target.href, active: false } : null;
 newTab;
 ```
 
-## URLを確認してから現在のタブで開く
+### URLを確認してから現在のタブで開く
 ```javascript
 /**
  * @name リンクのURLを確認
@@ -42,12 +43,12 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
   }
 }
 ```
-# その他の小技
 
-## Simple Gestureの設定画面を開く
+## その他の小技
+### Simple Gestureの設定画面を開く
 「URLを新しいタブ開く」を選択して、URLに「options.html」を指定してください。
 
-## (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
+### (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
 `SimpleGesture.exit()`でJavascriptを抜けることができます。  
 `return`は、`return not in function.`エラーになります。
 ``` javascript

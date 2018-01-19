@@ -49,7 +49,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 
 ## (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
 `SimpleGesture.exit()`でJavascriptを抜けることができます。  
-`return`は｀return not in function.`エラーになります。
+`return`は、`return not in function.`エラーになります。
 ``` javascript
 /** @name ぐぐる */
 const q = prompt();

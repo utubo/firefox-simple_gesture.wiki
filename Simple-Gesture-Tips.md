@@ -45,7 +45,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
-## Cancel Fullscreen
+## Cancel Fullscreen (only media player)
 ``` javascript
 /** @name Cancel fullscreen */
 document.mozFullScreenElement && document.mozCancelFullScreen();

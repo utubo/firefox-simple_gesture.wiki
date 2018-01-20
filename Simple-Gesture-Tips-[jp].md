@@ -44,6 +44,15 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
+## ビデオ再生時の全画面表示を解除する
+``` javascript
+/** @name 全画面表示を解除 */
+document.mozFullScreenElement && document.mozCancelFullScreen();
+```
+ページ全体を全画面表示にする方法はないのかもしれない…
+あと将来的に`mozFullScreenElement`とかは`moz`が取れて
+`fullscreenElement`と`exitFullscreen`になります。(`s`は小文字になるらしい)
+
 ## その他の小技
 ### カスタムジェスチャでSimpleGestureの設定画面を開く
 `URLを新しいタブ開く`を選択して、URLに`options.html`を指定してください。

@@ -45,6 +45,13 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
+## Cancel Fullscreen
+``` javascript
+/** @name Cancel fullscreen */
+document.mozFullScreenElement && document.mozCancelFullScreen();
+```
+Sorry, I couldn't find the way to go fullscreen.
+
 ## Other tips
 ### Open Simple-Gesture's settings page with custom gesture
 Select `Open URL in a new tab.` and set URL `options.html`.

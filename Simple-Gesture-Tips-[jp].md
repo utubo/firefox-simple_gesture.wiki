@@ -42,6 +42,16 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
     break;
   }
 }
+
+```
+## ページ送り
+``` javascript
+/** @name ページアップ */
+window.scrollByPages(-1, { behavior: 'smooth' });
+```
+``` javascript
+/** @name ページダウン */
+window.scrollByPages(1, { behavior: 'smooth' });
 ```
 
 ## ビデオ再生時の全画面表示を解除する

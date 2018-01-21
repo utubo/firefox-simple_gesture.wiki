@@ -45,6 +45,16 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
+## PageUP/PageDown
+``` javascript
+/** @name pageUp */
+window.scrollByPages(-1, { behavior: 'smooth' });
+```
+``` javascript
+/** @name pageDown */
+window.scrollByPages(1, { behavior: 'smooth' });
+```
+
 ## Cancel Fullscreen (only media player)
 ``` javascript
 /** @name Cancel fullscreen */

@@ -9,7 +9,7 @@
 const q = 'q=' + prompt();
 /* 最後に評価された式の結果に「url」というプロパティがある場合、
    新しいタブでそのURLを開きます。 */
-const newTab = q ? { url: ('https://www.google.com/search?' + q) } : null;
+const newTab = q ? { url: ('https://www.google.com/search?q=' + encodeURIComponent(q)) } : null;
 newTab;
 ```
 

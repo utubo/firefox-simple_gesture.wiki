@@ -44,15 +44,6 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 
 ```
-## ページ送り
-``` javascript
-/** @name ページアップ */
-window.scrollByPages(-1, { behavior: 'smooth' });
-```
-``` javascript
-/** @name ページダウン */
-window.scrollByPages(1, { behavior: 'smooth' });
-```
 
 ## ビデオ再生時の全画面表示を解除する
 ``` javascript
@@ -64,9 +55,6 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 `fullscreenElement`と`exitFullscreen`になります。(`s`は小文字になるらしい)
 
 ## その他の小技
-### カスタムジェスチャでSimpleGestureの設定画面を開く
-`URLを新しいタブ開く`を選択して、URLに`options.html`を指定してください。
-
 ### (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
 `SimpleGesture.exit()`でJavascriptを抜けることができます。  
 `return`は、`return not in function.`エラーになります。

@@ -1,7 +1,7 @@
 # カスタムジェスチャ
 
 ## Javascriptの例
-### 選択中の文字列をgoogleで検索する
+### 入力した文字列をgoogleで検索する
 ```javascript
 /**
  * @name ググる

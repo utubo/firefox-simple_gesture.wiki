@@ -45,16 +45,6 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
-## PageUP/PageDown
-``` javascript
-/** @name pageUp */
-window.scrollByPages(-1, { behavior: 'smooth' });
-```
-``` javascript
-/** @name pageDown */
-window.scrollByPages(1, { behavior: 'smooth' });
-```
-
 ## Cancel Fullscreen (only media player)
 ``` javascript
 /** @name Cancel fullscreen */
@@ -63,9 +53,6 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 Sorry, I couldn't find the way to go fullscreen.
 
 ## Other tips
-### Open Simple-Gesture's settings page with custom gesture
-Select `Open URL in a new tab.` and set URL `options.html`.
-
 ### (DRAFT on ver.2.3) How to exit javascript
 You can use `SimpleGesture.exit()` to exit javascript.
 ```javascript

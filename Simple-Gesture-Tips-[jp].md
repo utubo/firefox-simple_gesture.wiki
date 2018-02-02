@@ -4,12 +4,12 @@
 ### 選択中の文字列をgoogleで検索する
 ```javascript
 /**
- * @name 選択中の文字列をググる
+ * @name ググる
  */
-const query = 'q=' + encodeURIComponent(getSelection().toString());
+const q = 'q=' + prompt();
 /* 最後に評価された式の結果に「url」というプロパティがある場合、
    新しいタブでそのURLを開きます。 */
-const newTab = { url: ('https://www.google.com/search?' + query) };
+const newTab = q ? { url: ('https://www.google.com/search?' + q) } : null;
 newTab;
 ```
 

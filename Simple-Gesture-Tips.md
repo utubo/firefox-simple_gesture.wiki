@@ -1,7 +1,7 @@
 # Custom gesture tips
 
 ## Javascript samples
-### Search selected text in a new tab
+### Input keyword and open google in a new tab
 ```javascript
 /**
  * @name google

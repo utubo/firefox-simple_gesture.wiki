@@ -54,6 +54,17 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 あと将来的に`mozFullScreenElement`とかは`moz`が取れて
 `fullscreenElement`と`exitFullscreen`になります。(`s`は小文字になるらしい)
 
+## 最初の入力欄にフォーカスする
+``` javascript
+/** @name 最初の入力欄にフォーカスする */
+for (let e of document.getElementsByTagName('INPUT')) {
+  if (!e.getAttribute('type') || e.getAttribute('type').match(/text|search/)) {
+    e.focus();
+    break;
+  }
+}
+```
+
 ## その他の小技
 ### (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
 `SimpleGesture.exit()`でJavascriptを抜けることができます。  

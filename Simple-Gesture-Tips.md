@@ -52,6 +52,17 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 ```
 Sorry, I couldn't find the way to go fullscreen.
 
+## Focus to the first inputbox
+``` javascript
+/** @name Focus to the first inputbox */
+for (let e of document.getElementsByTagName('INPUT')) {
+  if (!e.getAttribute('type') || e.getAttribute('type').match(/text|search/)) {
+    e.focus();
+    break;
+  }
+}
+```
+
 ## Other tips
 ### (DRAFT on ver.2.3) How to exit javascript
 You can use `SimpleGesture.exit()` to exit javascript.

@@ -58,6 +58,7 @@ Sorry, I couldn't find the way to go fullscreen.
 for (let e of document.getElementsByTagName('INPUT')) {
   if (!e.getAttribute('type') || e.getAttribute('type').match(/text|search/)) {
     e.focus();
+    e.select();
     break;
   }
 }

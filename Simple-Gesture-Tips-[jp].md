@@ -45,7 +45,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 
 ```
 
-## ビデオ再生時の全画面表示を解除する
+### ビデオ再生時の全画面表示を解除する
 ``` javascript
 /** @name 全画面表示を解除 */
 document.mozFullScreenElement && document.mozCancelFullScreen();
@@ -54,7 +54,7 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 あと将来的に`mozFullScreenElement`とかは`moz`が取れて
 `fullscreenElement`と`exitFullscreen`になります。(`s`は小文字になるらしい)
 
-## 最初の入力欄にフォーカスする
+### 最初の入力欄にフォーカスする
 ``` javascript
 /** @name 最初の入力欄にフォーカスする */
 for (let e of document.getElementsByTagName('INPUT')) {

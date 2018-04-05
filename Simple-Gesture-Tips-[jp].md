@@ -60,6 +60,7 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 for (let e of document.getElementsByTagName('INPUT')) {
   if (!e.getAttribute('type') || e.getAttribute('type').match(/text|search/)) {
     e.focus();
+    e.select();
     break;
   }
 }

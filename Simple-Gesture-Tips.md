@@ -45,14 +45,14 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
-## Cancel Fullscreen (only media player)
+### Cancel Fullscreen (only media player)
 ``` javascript
 /** @name Cancel fullscreen */
 document.mozFullScreenElement && document.mozCancelFullScreen();
 ```
 Sorry, I couldn't find the way to go fullscreen.
 
-## Focus to the first inputbox
+### Focus to the first inputbox
 ``` javascript
 /** @name Focus to the first inputbox */
 for (let e of document.getElementsByTagName('INPUT')) {

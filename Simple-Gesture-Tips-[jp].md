@@ -77,3 +77,17 @@ if (!q) SimpleGesture.exit();
 const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection().toString());
 { url: url };
 ```
+### (DRAFT on ver.2.7) Simple-Gesutreのコマンドを実行する
+`SimpleGesutre.doCommand()`でSimple-Gesutreのコマンドを実行できます。
+```javascript
+SimpleGesture.doCommand('reload');
+```
+注意: スクリプトの中では「現在のタブ」は変更されません。
+```javascript
+// 以下のとき
+// TAB-A = 表示中のタブ
+// TAB-B = 次のタブ
+SimpleGesture.doCommand('nextTab'); // 次のタブを表示する (これは動く)
+SimpleGesture.doCommand('reload'); // 更新する (更新されるのはTAB-BではなくTAB-A)
+```
+対応しようとするとソースが大変なことになりそうなので許してください…

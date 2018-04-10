@@ -74,3 +74,18 @@ if (!q) SimpleGesture.exit();
 const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection().toString());
 { url: url };
 ```
+
+### (DRAFT on ver.2.7) How to execute Simple-Gesutre's command
+You can use `SimpleGesutre.doCommand()` to execute Simple-Gesutre's command.
+```javascript
+SimpleGesture.doCommand('reload');
+```
+Note: you can't change target of basic commands.  
+```javascript
+// when
+// TAB-A = current tab
+// TAB-B = next tab
+SimpleGesture.doCommand('nextTab'); // Show TAB-B (this works. but...)
+SimpleGesture.doCommand('reload'); // Refresh TAB-A (NOT TAB-B !)
+```
+Because Simple-Gesture is simple.

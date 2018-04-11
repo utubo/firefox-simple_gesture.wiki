@@ -86,6 +86,6 @@ Note: you can't change target of basic commands.
 // TAB-A = current tab
 // TAB-B = next tab
 SimpleGesture.doCommand('nextTab'); // Show TAB-B (this works. but...)
-SimpleGesture.doCommand('reload'); // Refresh TAB-A (NOT TAB-B !)
+SimpleGesture.doCommand('reload'); // Reload TAB-A (NOT TAB-B !)
 ```
 Because Simple-Gesture is simple.

@@ -67,6 +67,12 @@ for (let e of document.getElementsByTagName('INPUT')) {
 ```
 
 ## その他の小技
+### タブを閉じる
+`window.close();`の代わりに次のコードでタブを閉じることができます。
+```javascript
+browser.runtime.sendMessage('close');
+```
+
 ### (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
 `SimpleGesture.exit()`でJavascriptを抜けることができます。  
 `return`は、`return not in function.`エラーになります。

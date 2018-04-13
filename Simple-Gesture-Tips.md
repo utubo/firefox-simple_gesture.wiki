@@ -65,6 +65,12 @@ for (let e of document.getElementsByTagName('INPUT')) {
 ```
 
 ## Other tips
+### Close current tab with user script.
+You can use this code instead of `window.close();`
+```javascript
+browser.runtime.sendMessage('close');
+```
+
 ### (DRAFT on ver.2.3) How to exit javascript
 You can use `SimpleGesture.exit()` to exit javascript.
 ```javascript

@@ -88,6 +88,15 @@ const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection
 ```javascript
 SimpleGesture.doCommand('reload');
 ```
+'toggleUserAgent'には以下のオプションがあります。
+```javascript
+// UserAgentを'ABC' ⇔ デフォルトで切り替える
+SimpleGesture.doCommand('toggleUserAgent', { userAgent: 'ABC' });
+// UserAgentを'ABC'にする
+SimpleGesture.doCommand('toggleUserAgent', { userAgent: 'ABC', force: true });
+// UserAgentをデフォルトに戻す
+SimpleGesture.doCommand('toggleUserAgent', { userAgent: null });
+````
 注意: スクリプトの中では「現在のタブ」は変更されません。
 ```javascript
 // 以下のとき

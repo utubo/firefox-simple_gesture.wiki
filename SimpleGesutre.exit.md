@@ -1,4 +1,4 @@
-## SimpleGesture.exit
+## (DRAFT in version2.7)SimpleGesture.exit
 
 You can use `SimpleGesture.exit()` to exit javascript.
 

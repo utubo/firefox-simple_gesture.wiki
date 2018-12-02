@@ -66,43 +66,13 @@ for (let e of document.getElementsByTagName('INPUT')) {
 }
 ```
 
+### API
+SimpleGestureが用意したAPIを利用して、いくつか特殊な操作を行えます。<br>
+API(./HOME#API)
+
 ## その他の小技
 ### タブを閉じる
 `window.close();`の代わりに次のコードでタブを閉じることができます。
 ```javascript
 browser.runtime.sendMessage('close');
 ```
-
-### (実験中ver2.3)カスタムジェスチャのJavascriptを中断する
-`SimpleGesture.exit()`でJavascriptを抜けることができます。  
-`return`は、`return not in function.`エラーになります。
-``` javascript
-/** @name ぐぐる */
-const q = prompt();
-if (!q) SimpleGesture.exit(); 
-const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection().toString());
-{ url: url };
-```
-### (DRAFT on ver.2.7) Simple-Gesutreのコマンドを実行する
-`SimpleGesutre.doCommand()`でSimple-Gesutreのコマンドを実行できます。
-```javascript
-SimpleGesture.doCommand('reload');
-```
-'toggleUserAgent'には以下のオプションがあります。
-```javascript
-// UserAgentを'ABC' ⇔ デフォルトで切り替える
-SimpleGesture.doCommand('toggleUserAgent', { userAgent: 'ABC' });
-// UserAgentを'ABC'にする
-SimpleGesture.doCommand('toggleUserAgent', { userAgent: 'ABC', force: true });
-// UserAgentをデフォルトに戻す
-SimpleGesture.doCommand('toggleUserAgent', { userAgent: null });
-````
-注意: スクリプトの中では「現在のタブ」は変更されません。
-```javascript
-// 以下のとき
-// TAB-A = 表示中のタブ
-// TAB-B = 次のタブ
-SimpleGesture.doCommand('nextTab'); // 次のタブを表示する (これは動く)
-SimpleGesture.doCommand('reload'); // 更新する (更新されるのはTAB-BではなくTAB-A)
-```
-対応しようとするとソースが大変なことになりそうなので許してください…

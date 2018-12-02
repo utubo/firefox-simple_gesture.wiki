@@ -1,6 +1,14 @@
 ## SimpleGesture.exit
 
 You can use `SimpleGesture.exit()` to exit javascript.
+
+### Syntax
+```javascript
+SimpleGesture.exit(); 
+```
+
+### Examples
+
 ```javascript
 /** @name google */
 const q = prompt();

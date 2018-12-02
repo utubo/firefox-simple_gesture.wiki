@@ -18,7 +18,7 @@ SimpleGesture.open(
     'https://www.google.ne.jp',
     {
         inNewTab: false,
-        code: `alert('hello');`
+        code: `alert('Hello');`
     }
 );
 ```

@@ -1,1 +1,5 @@
-Welcome to the firefox-simple_gesture wiki!
+# SimpleGesture
+
+## Custom gesture
+* [Samples](./Simple-Gesture-Tips)
+* [API](./API)

@@ -75,6 +75,10 @@ for (let e of document.getElementsByTagName('INPUT')) {
 }
 ```
 
+## API
+You can use some API.
+[HOME](./)
+
 ## Other tips
 ### Close current tab with user script.
 You can use this code instead of `window.close();`

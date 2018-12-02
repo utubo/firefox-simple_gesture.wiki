@@ -1,6 +1,6 @@
 ## (DRAFT in version2.7) SimpleGesture.doCommand
 
-You can use `SimpleGesutre.doCommand()` to execute Simple-Gesutre's command.
+`SimpleGesutre.doCommand()`でSimple-Gesutreのコマンドを実行できます。
 
 ### Syntax
 ```javascript
@@ -10,25 +10,26 @@ SimpleGesture.doCommand(commandName);
 ### Parameters
 #### commandName
 `reload`, `close`, etc...<br>
-You can select with select box, if you enable "Experimental features" in Setting-page.
+設定画面で「実験的な機能を有効にする」をオンにすると、
+javascript編集画面でセレクトボックスから選択できます。
 
-`toggleUserAgent` has a some options.
+`toggleUserAgent`には以下のオプションがあります。
 ```javascript
-// toggle 'ABC' <-> default
+// UserAgentを'ABC' ⇔ デフォルトで切り替える
 SimpleGesture.doCommand('toggleUserAgent', { userAgent: 'ABC' });
-// change to 'ABC'.
+// UserAgentを'ABC'にする
 SimpleGesture.doCommand('toggleUserAgent', { userAgent: 'ABC', force: true });
-// reset.
+// UserAgentをデフォルトに戻す
 SimpleGesture.doCommand('toggleUserAgent', { userAgent: null });
 ````
 
 ### Note
-you can't change target of basic commands.  
+スクリプトの中では「現在のタブ」は変更されません。
 ```javascript
-// when
-// TAB-A = current tab
-// TAB-B = next tab
-SimpleGesture.doCommand('nextTab'); // Show TAB-B (this works. but...)
-SimpleGesture.doCommand('reload'); // Reload TAB-A (NOT TAB-B !)
+// 以下のとき
+// TAB-A = 表示中のタブ
+// TAB-B = 次のタブ
+SimpleGesture.doCommand('nextTab'); // 次のタブを表示する (これは動く)
+SimpleGesture.doCommand('reload'); // 更新する (更新されるのはTAB-BではなくTAB-A)
 ```
-Because Simple-Gesture is simple.
+対応しようとするとソースが大変なことになりそうなので許してください…

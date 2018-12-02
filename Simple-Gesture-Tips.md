@@ -13,6 +13,17 @@ const newTab = q ? { url: ('https://www.google.com/search?q=' + encodeURICompone
 newTab;
 ```
 
+#### In next version
+```javascript
+/**
+ * @name google
+ */
+const q = prompt();
+if (q) {
+    SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(q));
+}
+```
+
 ### Open target link in background
 ```javascript
 /**

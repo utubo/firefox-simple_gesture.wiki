@@ -66,7 +66,7 @@ for (let e of document.getElementsByTagName('INPUT')) {
 }
 ```
 
-### API
+## API
 SimpleGestureが用意したAPIを利用して、いくつか特殊な操作を行えます。<br>
 [HOME](./)
 

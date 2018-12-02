@@ -68,7 +68,7 @@ for (let e of document.getElementsByTagName('INPUT')) {
 
 ### API
 SimpleGestureが用意したAPIを利用して、いくつか特殊な操作を行えます。<br>
-API(./HOME#API)
+[HOME](./wiki)
 
 ## その他の小技
 ### タブを閉じる

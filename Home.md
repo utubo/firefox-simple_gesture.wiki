@@ -2,4 +2,7 @@
 
 ## Custom gesture
 * [Samples](./Simple-Gesture-Tips)
-* [API](./API)
+* [API]
+** [SimpleGesutre.doCommand](./SimpleGesutre.doCommand)
+** [SimpleGesutre.open](./SimpleGesutre.open)
+** [SimpleGesutre.exit](./SimpleGesutre.exit)

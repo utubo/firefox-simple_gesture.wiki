@@ -1,6 +1,6 @@
 # Custom gesture tips
 
-## Javascript samples
+## Javascript examples
 ### Input keyword and open google in a new tab
 ```javascript
 /**

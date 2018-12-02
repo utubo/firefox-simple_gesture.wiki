@@ -1,0 +1,11 @@
+## SimpleGesture.exit
+
+You can use `SimpleGesture.exit()` to exit javascript.
+```javascript
+/** @name google */
+const q = prompt();
+if (!q) SimpleGesture.exit(); 
+const url = 'https://www.google.com/search?q=' + encodeURIComponent(getSelection().toString());
+{ url: url };
+```
+

@@ -1,4 +1,4 @@
-## (DRAFT in ver.2.7) SimpleGesture.doCommand
+## (DRAFT in version2.7) SimpleGesture.doCommand
 
 You can use `SimpleGesutre.doCommand()` to execute Simple-Gesutre's command.
 

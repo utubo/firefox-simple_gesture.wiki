@@ -1,11 +1,18 @@
 ## (DRAFT on ver.2.7) SimpleGesture.doCommand
 
 You can use `SimpleGesutre.doCommand()` to execute Simple-Gesutre's command.
+
+### Syntax
 ```javascript
-SimpleGesture.doCommand('reload');
+SimpleGesture.doCommand(commandName);
 ```
 
-'toggleUserAgent' has a some options.
+### Parameters
+#### commandName
+`reload`, `close`, etc...<br>
+You can select with select box, if you enable "Experimental features" in Setting-page.
+
+`toggleUserAgent` has a some options.
 ```javascript
 // toggle 'ABC' <-> default
 SimpleGesture.doCommand('toggleUserAgent', { userAgent: 'ABC' });
@@ -15,7 +22,8 @@ SimpleGesture.doCommand('toggleUserAgent', { userAgent: 'ABC', force: true });
 SimpleGesture.doCommand('toggleUserAgent', { userAgent: null });
 ````
 
-Note: you can't change target of basic commands.  
+### Note
+you can't change target of basic commands.  
 ```javascript
 // when
 // TAB-A = current tab

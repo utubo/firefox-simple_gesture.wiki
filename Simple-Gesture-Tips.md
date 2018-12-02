@@ -76,7 +76,7 @@ for (let e of document.getElementsByTagName('INPUT')) {
 ```
 
 ## API
-You can use some API.
+You can use some API.<br>
 [HOME](./)
 
 ## Other tips

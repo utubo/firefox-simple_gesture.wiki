@@ -1,4 +1,5 @@
 ## (DRAFT in version2.7) SimpleGesture.doCommand
+[jp](./SimpleGesture.doCommand-[jp])
 
 You can use `SimpleGesutre.doCommand()` to execute Simple-Gesutre's command.
 

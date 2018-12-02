@@ -6,13 +6,13 @@ You can use `SimpleGesture.open(url)` to Open URL.
 ```javascript
 SimpleGesture.open(url, options)
 ```
-
-### options
+### Parameters
+#### options
  * inNewTab ... Open url in a new tab. (default value is true.)
  * active ... Active the new tab. (default value is true.)
  * code ... Javascript to inject, as a text string.
 
-### Sample
+### Examples
 ```javascript
 SimpleGesture.open(
     'https://www.google.ne.jp',

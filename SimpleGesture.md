@@ -1,5 +1,3 @@
-# SimpleGesture
-
 ## Custom gesture
 * [Examples](./Simple-Gesture-Tips#javascript-examples)
 * API

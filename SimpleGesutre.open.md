@@ -4,7 +4,7 @@ You can use `SimpleGesture.open(url)` to Open URL.
 
 ### Syntax
 ```javascript
-SimpleGesture.open(url, options)
+SimpleGesture.open(url, options);
 ```
 ### Parameters
 #### options
@@ -21,5 +21,4 @@ SimpleGesture.open(
         code: `alert('hello');`
     }
 );
-```
 ```

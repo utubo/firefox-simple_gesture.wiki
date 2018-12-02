@@ -1,3 +1,4 @@
+[[jp]](./Simple-Gesture-Tips-[jp])
 # Custom gesture tips
 
 ## Javascript examples

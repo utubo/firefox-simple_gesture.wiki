@@ -1,4 +1,4 @@
-## SimpleGesutre.open
+## (DRAFT in version 2.11)SimpleGesture.open
 
 You can use `SimpleGesture.open(url)` to Open URL.
 

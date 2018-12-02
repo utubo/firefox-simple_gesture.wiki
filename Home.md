@@ -1,7 +1,7 @@
 # SimpleGesture
 
 ## Custom gesture
-* [Samples](./Simple-Gesture-Tips)
+* [Examples](./Simple-Gesture-Tips)
 * API
   * [SimpleGesutre.doCommand](./SimpleGesutre.doCommand)
   * [SimpleGesutre.open](./SimpleGesutre.open)

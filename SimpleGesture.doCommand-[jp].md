@@ -37,4 +37,6 @@ SimpleGesture.doCommand('reload'); // 更新する (更新されるのはTAB-B�
 ### P.S.
 まだ関数名をどうしようか迷ってます…<br>
 `doCommand()`よりも`execeute()`の方が簡潔？<br>
-それらよりも単に`do()`とか`exec()`の方がいいかな…？
+それらよりも単に`do()`とか`exec()`の方がいいかな…？<br>
+Javascriptを実行するのが`executeScript`だから`executeGesture`がいいのか…長い…
+

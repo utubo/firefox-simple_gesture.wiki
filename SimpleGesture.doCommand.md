@@ -33,3 +33,17 @@ SimpleGesture.doCommand('nextTab'); // Show TAB-B (this works. but...)
 SimpleGesture.doCommand('reload'); // Reload TAB-A (NOT TAB-B !)
 ```
 Because Simple-Gesture is simple.
+
+### P.S.
+I'm worried about name.<br>
+`SimpleGesture.doCommand()`, `SimpleGesture.execute()`, `SimpleGesture.do()` or `SimpleGesture.exec()` etc...<br>
+<br>
+And, this API can be substituted by this code, so this API may not be necessary.
+```javascript
+browser.runtime.sendMessage(commandName);
+```
+or
+```javascript
+browser.runtime.sendMessage(JSON.stringify({ command: commandName, options...}));
+```
+

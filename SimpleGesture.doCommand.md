@@ -7,6 +7,7 @@ You can use `SimpleGesutre.doCommand()` to execute Simple-Gesutre's command.
 ```javascript
 SimpleGesture.doCommand(commandName);
 ```
+[I'm still debating the name of this API.](#ps)
 
 ### Parameters
 #### commandName

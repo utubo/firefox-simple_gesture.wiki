@@ -33,3 +33,8 @@ SimpleGesture.doCommand('nextTab'); // 次のタブを表示する (これは動
 SimpleGesture.doCommand('reload'); // 更新する (更新されるのはTAB-BではなくTAB-A)
 ```
 対応しようとするとソースが大変なことになりそうなので許してください…
+
+### P.S.
+まだ関数名をどうしようか迷ってます…<br>
+`doCommand()`よりも`execeute()`の方が簡潔？<br>
+単に`do()`とか`exec()`の方がいいかな…？

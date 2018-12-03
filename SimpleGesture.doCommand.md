@@ -37,4 +37,5 @@ Because Simple-Gesture is simple.
 
 ### P.S.
 I'm still debating the name of this API.<br>
-`SimpleGesture.doCommand()`, `SimpleGesture.execute()`, `SimpleGesture.do()` or `SimpleGesture.exec()` etc...
+`SimpleGesture.doCommand()`, `SimpleGesture.execute()`, `SimpleGesture.do()` or `SimpleGesture.exec()` etc...<br>
+Which is best?

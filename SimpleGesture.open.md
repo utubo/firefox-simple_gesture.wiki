@@ -8,9 +8,9 @@ SimpleGesture.open(url, options);
 ```
 ### Parameters
 #### options
- * inNewTab ... Open url in a new tab. (default value is true.)
- * active ... Active the new tab. (default value is true.)
- * code ... Javascript to inject, as a text string.
+ * inNewTab ... boolean. Open url in a new tab. (default value is true.)
+ * active ... boolean. Whether the tab should be active. (default value is true.)
+ * code ... string. Javascript to inject, as a text string.
 
 ### Examples
 ```javascript

@@ -35,5 +35,5 @@ SimpleGesture.doCommand('reload'); // Reload TAB-A (NOT TAB-B !)
 Because Simple-Gesture is simple.
 
 ### P.S.
-I'm worried about the name of this API.<br>
+I'm still debating the name of this API.<br>
 `SimpleGesture.doCommand()`, `SimpleGesture.execute()`, `SimpleGesture.do()` or `SimpleGesture.exec()` etc...

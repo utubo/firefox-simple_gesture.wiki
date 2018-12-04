@@ -14,6 +14,9 @@ SimpleGesture.open(url, options);
 
 ### Examples
 ```javascript
+SimpleGesture.open('https://www.google.ne.jp');
+```
+```javascript
 SimpleGesture.open(
     'https://www.google.ne.jp',
     {

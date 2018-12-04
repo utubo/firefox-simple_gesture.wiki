@@ -1,5 +1,5 @@
-## (DRAFT in version2.7) SimpleGesture.doCommand
-
+(DRAFT in version2.7)
+***
 `SimpleGesutre.doCommand()`でSimple-Gesutreのコマンドを実行できます。
 
 ### Syntax

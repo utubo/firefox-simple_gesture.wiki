@@ -8,7 +8,7 @@ for example
 #11223399
 ```
 
-# Tips of Custom-gesture
+# Tips of custom-gesture
 
 ## Javascript examples
 ### Input keyword and open google in a new tab

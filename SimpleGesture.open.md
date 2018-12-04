@@ -8,7 +8,7 @@ SimpleGesture.open(url, options);
 ```
 ### Parameters
 #### `url`
- string. url mast starts with `http://` or `https://`.
+ string that starts with `http://` or `https://`.
 #### `options` (Optional)
  * inNewTab ... boolean. Open url in a new tab.  (Optional, Default value is true.)
  * active ... boolean. Whether the tab should be active.  (Optional, Default value is true.)

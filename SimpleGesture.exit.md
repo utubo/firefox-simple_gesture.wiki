@@ -2,12 +2,12 @@
 ***
 You can use `SimpleGesture.exit()` to exit javascript.
 
-## Syntax
+### Syntax
 ```javascript
 SimpleGesture.exit(); 
 ```
 
-## Examples
+### Examples
 
 ```javascript
 /** @name google */

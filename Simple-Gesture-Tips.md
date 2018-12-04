@@ -1,6 +1,14 @@
 [[jp]](./Simple-Gesture-Tips-[jp])
 ***
-# Custom gesture tips
+# Tips of the settings
+## How to set the opacity of the background color of the command.
+You can set it with "RRGGBBAA" format.
+for example
+```
+#11223399
+```
+
+# Tips of Custom-gesture
 
 ## Javascript examples
 ### Input keyword and open google in a new tab

@@ -45,6 +45,21 @@ let target = SimpleGesture.target;
 while (target && !target.href) {
   target = target.parentNode;
 }
+if (target) {
+  SimpleGesture.open(target.href, { active: false });
+}
+```
+or
+
+```javascript
+/**
+ * @name Open in bg
+ */
+/* You can use "SimpleGesture.target" to get the gesture target. */
+let target = SimpleGesture.target;
+while (target && !target.href) {
+  target = target.parentNode;
+}
 /* If the last evaluated statement's 'active' property is false,
    then Simple-Gesture opens it in background. */
 const newTab = target ? { url: target.href, active: false } : null;

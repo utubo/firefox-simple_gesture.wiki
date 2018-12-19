@@ -17,21 +17,22 @@ for example
  * @name google
  */
 const q = prompt();
-/* If the last evaluated statement has 'url' property,
-   then Simple-Gesture opens it in a new tab. */
-const newTab = q ? { url: ('https://www.google.com/search?q=' + encodeURIComponent(q)) } : null;
-newTab;
+if (q) {
+    SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(q));
+}
 ```
 
-#### In next version
+or
+
 ```javascript
 /**
  * @name google
  */
 const q = prompt();
-if (q) {
-    SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(q));
-}
+/* If the last evaluated statement has 'url' property,
+   then Simple-Gesture opens it in a new tab. */
+const newTab = q ? { url: ('https://www.google.com/search?q=' + encodeURIComponent(q)) } : null;
+newTab;
 ```
 
 ### Open target link in background

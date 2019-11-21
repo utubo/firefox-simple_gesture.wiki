@@ -82,6 +82,20 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
+### Paste and Go
+```javascript
+/**
+ * @name Paste and Go
+ */
+navigator.clipboard.readText().then(text => {
+  if (text.startsWith("^http://") || text.startsWith("^https://")) {
+      SimpleGesture.open(text);
+  } else {
+      SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(text));
+  }
+});
+```
+
 ### Cancel Fullscreen (only media player)
 ``` javascript
 /** @name Cancel fullscreen */

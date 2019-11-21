@@ -117,7 +117,7 @@ for (let e of document.getElementsByTagName('INPUT')) {
 
 ## API
 You can use some API.<br>
-[HOME](./)
+[here](https://github.com/utubo/firefox-simple_gesture/wiki#api)
 
 ## Other tips
 ### Close current tab with user script.

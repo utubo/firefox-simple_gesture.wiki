@@ -58,6 +58,20 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 
 ```
 
+### 貼り付けて移動
+```javascript
+/**
+ * @name Paste and Go
+ */
+navigator.clipboard.readText().then(text => {
+  if (text.startsWith("^http://") || text.startsWith("^https://")) {
+      SimpleGesture.open(text);
+  } else {
+      SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(text));
+  }
+});
+```
+
 ### ビデオ再生時の全画面表示を解除する
 ``` javascript
 /** @name 全画面表示を解除 */

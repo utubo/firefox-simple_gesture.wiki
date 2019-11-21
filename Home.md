@@ -1,8 +1,8 @@
 ## Custom gesture
-#### Examples
+### Examples
  [See tips](./Simple-Gesture-Tips#javascript-examples)
 
-#### API
+### API
   * [SimpleGesture.target](./SimpleGesture.target)
   * [SimpleGesture.doCommand](./SimpleGesture.doCommand)
   * [SimpleGesture.open](./SimpleGesture.open)

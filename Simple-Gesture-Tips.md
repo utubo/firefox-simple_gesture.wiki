@@ -88,7 +88,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
  * @name Paste and Go
  */
 navigator.clipboard.readText().then(text => {
-  if (text.startsWith("^http://") || text.startsWith("^https://")) {
+  if (text.startsWith("http://") || text.startsWith("https://")) {
       SimpleGesture.open(text);
   } else {
       SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(text));

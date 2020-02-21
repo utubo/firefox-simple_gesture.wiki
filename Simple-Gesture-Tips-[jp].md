@@ -72,15 +72,6 @@ navigator.clipboard.readText().then(text => {
 });
 ```
 
-### ビデオ再生時の全画面表示を解除する
-``` javascript
-/** @name 全画面表示を解除 */
-document.mozFullScreenElement && document.mozCancelFullScreen();
-```
-ページ全体を全画面表示にする方法はないのかもしれない…
-あと将来的に`mozFullScreenElement`とかは`moz`が取れて
-`fullscreenElement`と`exitFullscreen`になります。(`s`は小文字になるらしい)
-
 ### 最初の入力欄にフォーカスする
 ``` javascript
 /** @name 最初の入力欄にフォーカスする */
@@ -91,6 +82,43 @@ for (let e of document.getElementsByTagName('INPUT')) {
     break;
   }
 }
+```
+
+### ビデオ再生時の全画面表示を解除する
+``` javascript
+/** @name 全画面表示を解除 */
+document.mozFullScreenElement && document.mozCancelFullScreen();
+```
+ページ全体を全画面表示にする方法はないのかもしれない…
+あと将来的に`mozFullScreenElement`とかは`moz`が取れて
+`fullscreenElement`と`exitFullscreen`になります。(`s`は小文字になるらしい)
+
+### ビデオを5秒戻す/進める
+5秒戻す
+```javascript
+/** @name ビデオを5秒戻す */
+let video = SimpleGesture.target;
+if (!video || video.tagName != 'VIDEO') {
+  video = document.getElementsByTagName('VIDEO')[0];
+}
+if (video) {
+  video.currentTime = video.currentTime - 5;
+}
+```
+5秒進める
+```javascript
+/** @name ビデオを5秒進める */
+let video = SimpleGesture.target;
+if (!video || video.tagName != 'VIDEO') {
+  video = document.getElementsByTagName('VIDEO')[0];
+}
+if (video) {
+  video.currentTime = video.currentTime + 5;
+}
+```
+Youtubeだけで動かしたいときは↓を最初の行に入れてください。
+``` javascript
+if (!location.href.startsWith('https://m.youtube.com/')) { SimpleGesture.exit(); }
 ```
 
 ## API

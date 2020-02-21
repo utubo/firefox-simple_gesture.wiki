@@ -93,7 +93,7 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 あと将来的に`mozFullScreenElement`とかは`moz`が取れて
 `fullscreenElement`と`exitFullscreen`になります。(`s`は小文字になるらしい)
 
-### ビデオを5秒戻す/進める
+### ビデオを戻す/進める
 5秒戻す
 ```javascript
 /** @name ビデオを5秒戻す */

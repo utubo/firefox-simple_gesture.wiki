@@ -138,7 +138,7 @@ if (video) {
   video.currentTime = video.currentTime + 5;
 }
 ```
-You can insert this to first line for work on only youtube.
+You can insert this to first line for work on only Youtube.
 ``` javascript
 if (!location.href.startsWith('https://m.youtube.com/')) { SimpleGesture.exit(); }
 ```

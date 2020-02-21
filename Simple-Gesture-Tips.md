@@ -115,8 +115,8 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 ```
 Sorry, I couldn't find the way to go fullscreen.
 
-### Rewind / Seek forward a video (5sec)
-Rewind
+### Rewind / Seek forward a video
+Rewind 5sec.
 ```javascript
 /** @name Rewind a video */
 let video = SimpleGesture.target;
@@ -127,7 +127,7 @@ if (video) {
   video.currentTime = video.currentTime - 5;
 }
 ```
-Seek forward
+Seek forward 5sec.
 ```javascript
 /** @name Seek forward a video */
 let video = SimpleGesture.target;

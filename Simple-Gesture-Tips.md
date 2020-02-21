@@ -116,16 +116,7 @@ document.mozFullScreenElement && document.mozCancelFullScreen();
 Sorry, I couldn't find the way to go fullscreen.
 
 ### Rewind / Seek forward a video (5sec)
-```javascript
-/** @name Seek forward a video */
-let video = SimpleGesture.target;
-if (!video || video.tagName != 'VIDEO') {
-  video = document.getElementsByTagName('VIDEO')[0];
-}
-if (video) {
-  video.currentTime = video.currentTime + 5;
-}
-```
+Rewind
 ```javascript
 /** @name Rewind a video */
 let video = SimpleGesture.target;
@@ -136,7 +127,17 @@ if (video) {
   video.currentTime = video.currentTime - 5;
 }
 ```
-
+Seek forward
+```javascript
+/** @name Seek forward a video */
+let video = SimpleGesture.target;
+if (!video || video.tagName != 'VIDEO') {
+  video = document.getElementsByTagName('VIDEO')[0];
+}
+if (video) {
+  video.currentTime = video.currentTime + 5;
+}
+```
 You can insert this to first line for work on only youtube.
 ``` javascript
 if (!location.href.startsWith('https://m.youtube.com/')) { SimpleGesture.exit(); }

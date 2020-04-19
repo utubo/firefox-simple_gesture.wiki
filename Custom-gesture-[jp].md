@@ -6,7 +6,10 @@
 
 ## API
 SimpleGestureが用意したAPIを利用して、いくつか特殊な操作を行えます。<br>
-[HOME](./)
+  * [SimpleGesture.target](./SimpleGesture.target)
+  * [SimpleGesture.doCommand](./SimpleGesture.doCommand)
+  * [SimpleGesture.open](./SimpleGesture.open)
+  * [SimpleGesture.exit](./SimpleGesture.exit)
 
 ## タブ関係の覚書
 ### 入力した文字列をgoogleで検索する

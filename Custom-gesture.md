@@ -1,6 +1,5 @@
 [[jp]](./Custom-gesture-[jp])
 ***
-# Custom gesture
 
 ## Javascript examples
 

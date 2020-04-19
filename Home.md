@@ -1,6 +1,6 @@
 ## Custom gesture
 ### Examples
- [See tips](./Simple-Gesture-Tips#javascript-examples)
+ [See here](./Custom-gesture-examples)
 
 ### API
   * [SimpleGesture.target](./SimpleGesture.target)

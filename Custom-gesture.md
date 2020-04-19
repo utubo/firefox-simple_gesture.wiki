@@ -1,4 +1,4 @@
-[[jp]](./Simple-Gesture-Tips-[jp])
+[[jp]](./Custom-gesture-[jp])
 ***
 # Custom gesture
 

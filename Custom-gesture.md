@@ -8,8 +8,10 @@ see [[here]](./Custom-gesture-examples)
 
 ## API
 You can use some API.<br>
-see [[here]](https://github.com/utubo/firefox-simple_gesture/wiki#api).
-
+  * [SimpleGesture.target](./SimpleGesture.target)
+  * [SimpleGesture.doCommand](./SimpleGesture.doCommand)
+  * [SimpleGesture.open](./SimpleGesture.open)
+  * [SimpleGesture.exit](./SimpleGesture.exit)
 
 ## Tips - Open a new tab
 

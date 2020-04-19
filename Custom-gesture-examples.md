@@ -1,5 +1,5 @@
 [[jp]](./Custom-gesture-examples-[jp])
-# Custom gesture examples
+***
 
 ## Tab
 

@@ -9,12 +9,13 @@ You can use some API.<br>
   * [SimpleGesture.open](./SimpleGesture.open)
   * [SimpleGesture.exit](./SimpleGesture.exit)
 
-## Tips - Open a new tab
+## Tips with samples.
 
 ### Input keyword and open google in a new tab
 ```javascript
 /**
  * @name google
+ * SimpleGesture input value of @name automatically in Setting-page.
  */
 const q = prompt();
 if (q) {

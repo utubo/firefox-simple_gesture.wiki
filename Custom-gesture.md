@@ -1,6 +1,3 @@
-[[jp]](./Custom-gesture-[jp])
-***
-
 ## Javascript examples
 
 see [[here]](./Custom-gesture-examples)
@@ -91,3 +88,6 @@ You can use this code instead of `window.close();`
 ```javascript
 browser.runtime.sendMessage('close');
 ```
+
+***
+[[jp]](./Custom-gesture-[jp])

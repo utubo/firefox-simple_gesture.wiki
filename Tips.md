@@ -1,4 +1,7 @@
 [[jp]](./Tips-[jp])
+
+Custom gesture examples move to [[here]](./Custom-gesture-examples)
+
 ***
 # Tips of the settings
 ## How to set the opacity of the background color of the command.

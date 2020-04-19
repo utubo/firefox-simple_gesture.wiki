@@ -19,6 +19,7 @@ You can use some API.<br>
  */
 const q = prompt();
 if (q) {
+    /* You can use SimpleGesture.open(url) to open a new tab. */
     SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(q));
 }
 ```

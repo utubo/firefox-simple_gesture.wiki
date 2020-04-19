@@ -15,7 +15,7 @@ You can use some API.<br>
 ```javascript
 /**
  * @name google
- * SimpleGesture input value of @name automatically in Setting-page.
+ * SimpleGesture inputs the value of @name automatically in Setting-page.
  */
 const q = prompt();
 if (q) {

@@ -1,6 +1,3 @@
-[[jp]](./Custom-gesture-examples-[jp])
-***
-
 ## Tab
 
 ### Input keyword and open google in a new tab
@@ -116,3 +113,6 @@ You can insert this to first line for work on only Youtube.
 ``` javascript
 if (!location.href.startsWith('https://m.youtube.com/')) { SimpleGesture.exit(); }
 ```
+
+***
+[[jp]](./Custom-gesture-examples-[jp])

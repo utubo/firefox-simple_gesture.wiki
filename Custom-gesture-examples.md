@@ -52,7 +52,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 SimpleGesture.open(location.href);
 ```
 
-## Others
+## Common
 
 ### Paste and Go
 ```javascript
@@ -79,6 +79,8 @@ for (let e of document.getElementsByTagName('INPUT')) {
   }
 }
 ```
+
+## Media
 
 ### Cancel Fullscreen (only media player)
 ``` javascript

@@ -38,6 +38,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
     break;
   }
 }
+```
 
 ### 現在のURLを新しいタブで開く(セッションの複製はできません)
 ```javascript
@@ -45,8 +46,6 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
  * @name タブを複製する
  */ 
 SimpleGesture.open(location.href);
-```
-
 ```
 
 ## 一般

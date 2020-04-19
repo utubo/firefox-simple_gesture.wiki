@@ -113,13 +113,3 @@ Youtubeだけで動かしたいときは↓を最初の行に入れてくださ�
 if (!location.href.startsWith('https://m.youtube.com/')) { SimpleGesture.exit(); }
 ```
 
-## API
-SimpleGestureが用意したAPIを利用して、いくつか特殊な操作を行えます。<br>
-[HOME](./)
-
-## その他の小技
-### タブを閉じる
-`window.close();`の代わりに次のコードでタブを閉じることができます。
-```javascript
-browser.runtime.sendMessage('close');
-```

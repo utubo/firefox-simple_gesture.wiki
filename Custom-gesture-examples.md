@@ -33,7 +33,6 @@ if (target) {
 for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
   if (target.href) {
     if (confirm('Are you sure you want to open this URL?\n' + target.href)) {
-      /* You can use "location.href" to open url in current tab. :) */
       location.href = target.href;
     }
     break;

@@ -82,6 +82,14 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 }
 ```
 
+### Duplicate current tab. (Webextentions can't duplacted session.)
+```javascript
+/**
+ * @name Duplicate current tab
+ */ 
+{ url: location.href };
+```
+
 ### Paste and Go
 ```javascript
 /**

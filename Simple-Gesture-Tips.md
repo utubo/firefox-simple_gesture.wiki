@@ -87,7 +87,7 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
 /**
  * @name Duplicate current tab
  */ 
-{ url: location.href };
+SimpleGesture.open(location.href);
 ```
 
 ### Paste and Go

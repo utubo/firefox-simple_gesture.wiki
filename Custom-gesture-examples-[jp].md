@@ -76,6 +76,8 @@ for (let e of document.getElementsByTagName('INPUT')) {
 ```
 
 ### 画面全体を下げる
+HTML再上部にマージンを追加しタップしやすくします。
+追加されたマージンをタップするともとに戻ります。
 ```javascript
 /** @name 画面を下げる */
 if (_SGMT_) {
@@ -83,7 +85,7 @@ if (_SGMT_) {
 } else {
   var _SGMT_ = {
     HEIGHT: '60vh',
-    COLOR: '#d7d7bd',
+    COLOR: '#d7d7db',
     targets: [],
     apply: () => {
       document.documentElement.classList.add('SGMT');
@@ -108,7 +110,7 @@ if (_SGMT_) {
       background:${_SGMT_.COLOR};
       height:0vh;
       display:block;
-      transition:height .7s;
+      transition:height .5s;
       content:"";
     }
     html.SGMT::before {

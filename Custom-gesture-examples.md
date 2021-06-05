@@ -77,7 +77,7 @@ for (let e of document.getElementsByTagName('INPUT')) {
 ```
 
 ### 画面全体を下げる
-This script adds a margin at the top of the HTML to make it easier to tap.
+This script adds a margin at the top of the HTML to make it easier to tap.<br>
 Tapping on the added margin will restore it.
 ```javascript
 /** @name Margin-top */

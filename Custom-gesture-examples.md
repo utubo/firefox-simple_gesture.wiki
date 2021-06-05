@@ -81,10 +81,10 @@ This script adds a margin at the top of the HTML to make it easier to tap.<br>
 Tapping on the added margin will restore it.
 ```javascript
 /** @name Margin-top */
-if (_SGMT_) {
+if (window._SGMT_) {
   _SGMT_.apply();
 } else {
-  var _SGMT_ = {
+  window._SGMT_ = {
     HEIGHT: '60vh',
     COLOR: '#d7d7db',
     targets: [],
@@ -93,7 +93,7 @@ if (_SGMT_) {
       for (let t of _SGMT_.targets) {
         t.elm.style.marginTop = _SGMT_.HEIGHT;
       }
-      scrollTo({top:0, behavior:'smooth'});
+      setTimeout(() => scrollTo({top:0, behavior:'smooth'}), 10);
     },
     reset: e => {
       if(e.target.tagName!='HTML')return;

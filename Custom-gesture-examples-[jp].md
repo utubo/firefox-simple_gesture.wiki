@@ -76,8 +76,8 @@ for (let e of document.getElementsByTagName('INPUT')) {
 ```
 
 ### 画面全体を下げる
-/** @name 画面を下げる */
 ```javascript
+/** @name 画面を下げる */
 if (_SGMT_) {
   _SGMT_.apply();
 } else {

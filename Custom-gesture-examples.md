@@ -76,7 +76,7 @@ for (let e of document.getElementsByTagName('INPUT')) {
 }
 ```
 
-### 画面全体を下げる
+### Add a margin at the top of the HTML
 This script adds a margin at the top of the HTML to make it easier to tap.<br>
 Tapping on the added margin will restore it.
 ```javascript
@@ -93,6 +93,7 @@ if (_SGMT_) {
       for (let t of _SGMT_.targets) {
         t.elm.style.marginTop = _SGMT_.HEIGHT;
       }
+      scrollTo({top:0, behavior:'smooth'});
     },
     reset: e => {
       if(e.target.tagName!='HTML')return;

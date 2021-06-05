@@ -76,6 +76,64 @@ for (let e of document.getElementsByTagName('INPUT')) {
 }
 ```
 
+### 画面全体を下げる
+This script adds a margin at the top of the HTML to make it easier to tap.
+Tapping on the added margin will restore it.
+```javascript
+/** @name Margin-top */
+if (_SGMT_) {
+  _SGMT_.apply();
+} else {
+  var _SGMT_ = {
+    HEIGHT: '60vh',
+    COLOR: '#d7d7db',
+    targets: [],
+    apply: () => {
+      document.documentElement.classList.add('SGMT');
+      for (let t of _SGMT_.targets) {
+        t.elm.style.marginTop = _SGMT_.HEIGHT;
+      }
+    },
+    reset: e => {
+      if(e.target.tagName!='HTML')return;
+      document.documentElement.classList.remove('SGMT');
+      for (let t of _SGMT_.targets) {
+        t.elm.style.marginTop = t.org;
+      }
+    },
+    addTarget: e => {
+      _SGMT_.targets.push({elm: e, org: (e.style && e.style.marginTop || '')});
+    }
+  };
+  const s = document.createElement('style');
+  s.textContent = `
+    html::before {
+      background:${_SGMT_.COLOR};
+      height:0vh;
+      display:block;
+      transition:height .5s;
+      content:"";
+    }
+    html.SGMT::before {
+      height:${_SGMT_.HEIGHT};
+    }
+  `;
+  s.type = 'text/css';
+  document.head.appendChild(s);
+  let f = document.elementFromPoint(0, 0);
+  while (f) {
+    if (f.tagName === 'BODY' || f.tagName === 'HTML') break;
+    if (getComputedStyle(f).getPropertyValue('position') === 'fixed') {
+      _SGMT_.addTarget(f);
+      break;
+    }
+    f = f.parentNode;
+  }
+  addEventListener('click', _SGMT_.reset);
+  setTimeout(_SGMT_.apply, 10);
+}
+```
+
 ## Media
 
 ### Cancel Fullscreen (only media player)

@@ -80,10 +80,10 @@ HTML最上部にマージンを追加しタップしやすくします。<br>
 追加されたマージンをタップすると元に戻ります。
 ```javascript
 /** @name 画面を下げる */
-if (_SGMT_) {
+if (window._SGMT_) {
   _SGMT_.apply();
 } else {
-  var _SGMT_ = {
+  window._SGMT_ = {
     HEIGHT: '60vh',
     COLOR: '#d7d7db',
     targets: [],
@@ -92,7 +92,7 @@ if (_SGMT_) {
       for (let t of _SGMT_.targets) {
         t.elm.style.marginTop = _SGMT_.HEIGHT;
       }
-      scrollTo({top:0, behavior:'smooth'});
+      setTimeout(() => scrollTo({top:0, behavior:'smooth'}), 10);
     },
     reset: e => {
       if(e.target.tagName!='HTML')return;

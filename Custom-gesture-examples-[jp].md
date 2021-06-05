@@ -76,7 +76,7 @@ for (let e of document.getElementsByTagName('INPUT')) {
 ```
 
 ### 画面全体を下げる
-HTML再上部にマージンを追加しタップしやすくします。
+HTML最上部にマージンを追加しタップしやすくします。
 追加されたマージンをタップするともとに戻ります。
 ```javascript
 /** @name 画面を下げる */

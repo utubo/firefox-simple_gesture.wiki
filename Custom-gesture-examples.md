@@ -7,7 +7,7 @@
  */
 const q = prompt();
 if (q) {
-    SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(q));
+  SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(q));
 }
 ```
 
@@ -57,9 +57,9 @@ SimpleGesture.open(location.href);
  */
 navigator.clipboard.readText().then(text => {
   if (text.startsWith("http://") || text.startsWith("https://")) {
-      SimpleGesture.open(text);
+    SimpleGesture.open(text);
   } else {
-      SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(text));
+    SimpleGesture.open('https://www.google.com/search?q=' + encodeURIComponent(text));
   }
 });
 ```

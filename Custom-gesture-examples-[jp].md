@@ -92,6 +92,7 @@ if (_SGMT_) {
       for (let t of _SGMT_.targets) {
         t.elm.style.marginTop = _SGMT_.HEIGHT;
       }
+      scrollTo({top:0, behavior:'smooth'});
     },
     reset: e => {
       if(e.target.tagName!='HTML')return;

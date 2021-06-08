@@ -87,7 +87,6 @@ if (window._SGMT_) {
   window._SGMT_ = {
     HEIGHT: '60vh',
     COLOR: '#d7d7db',
-    targets: [],
     apply: () => {
       document.documentElement.classList.add('SGMT');
       scrollTo({top:0, behavior:'smooth'});

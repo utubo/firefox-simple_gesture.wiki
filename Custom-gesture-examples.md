@@ -92,7 +92,7 @@ if (window._SGMT_) {
       scrollTo({top:0, behavior:'smooth'});
     },
     reset: e => {
-      if(e.target.tagName!='HTML')return;
+      if (e.target.tagName!='HTML') return;
       document.documentElement.classList.remove('SGMT');
     },
   };

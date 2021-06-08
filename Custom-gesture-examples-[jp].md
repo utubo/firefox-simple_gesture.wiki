@@ -89,21 +89,12 @@ if (window._SGMT_) {
     targets: [],
     apply: () => {
       document.documentElement.classList.add('SGMT');
-      for (let t of _SGMT_.targets) {
-        t.elm.style.marginTop = _SGMT_.HEIGHT;
-      }
       scrollTo({top:0, behavior:'smooth'});
     },
     reset: e => {
       if(e.target.tagName!='HTML')return;
       document.documentElement.classList.remove('SGMT');
-      for (let t of _SGMT_.targets) {
-        t.elm.style.marginTop = t.org;
-      }
     },
-    addTarget: e => {
-      _SGMT_.targets.push({elm: e, org: (e.style && e.style.marginTop || '')});
-    }
   };
   const s = document.createElement('style');
   s.textContent = `
@@ -117,6 +108,9 @@ if (window._SGMT_) {
     html.SGMT::before {
       height:${_SGMT_.HEIGHT};
     }
+    .SGMT .SGMT-FIXED {
+      top:${_SGMT_.HEIGHT};
+    }
   `;
   s.type = 'text/css';
   document.head.appendChild(s);
@@ -124,7 +118,7 @@ if (window._SGMT_) {
   while (f) {
     if (f.tagName === 'BODY' || f.tagName === 'HTML') break;
     if (getComputedStyle(f).getPropertyValue('position') === 'fixed') {
-      _SGMT_.addTarget(f);
+      f.classList.add('SGMT-FIXED');
       break;
     }
     f = f.parentNode;

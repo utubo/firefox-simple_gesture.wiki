@@ -10,7 +10,7 @@ SimpleGesture.doCommand(commandName);
 ### Parameters
 #### commandName
 `reload`, `close`, etc...<br>
-設定画面で「実験的な機能を有効にする」をオンにすると、
+設定画面で「実験的な機能を表示する」をオンにすると、
 javascript編集画面でセレクトボックスから選択できます。
 
 `toggleUserAgent`には以下のオプションがあります。

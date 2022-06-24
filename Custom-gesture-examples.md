@@ -11,7 +11,7 @@ if (q) {
 }
 ```
 
-### Open target link in background
+### Open target link ~~in background~~
 ```javascript
 /**
  * @name Open in bg

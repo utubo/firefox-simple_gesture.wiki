@@ -10,3 +10,6 @@ for example
 ```
 #11223399
 ```
+
+## Open other extension popup
+https://github.com/utubo/firefox-simple_gesture/issues/71

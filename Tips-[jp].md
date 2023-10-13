@@ -12,3 +12,7 @@
 ```
 rgba(100, 100, 100, .5)
 ```
+
+## 他の拡張機能を開く
+Smart AutoClickというアプリでカスタムジェスチャのコマンド名をキャプチャすることで実現できるようです。
+https://github.com/utubo/firefox-simple_gesture/issues/71

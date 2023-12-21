@@ -12,19 +12,6 @@ if (q) {
 }
 ```
 
-### リンクを~~バックグラウンドで~~開く
-```javascript
-/**
- * @name バックグラウンドで開く
- */
-let target = SimpleGesture.target;
-while (target && !target.href) {
-  target = target.parentNode;
-}
-const newTab = target ? { url: target.href, active: false } : null;
-newTab;
-```
-
 ### URLを確認してから現在のタブで開く
 ```javascript
 /**
@@ -38,14 +25,6 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
     break;
   }
 }
-```
-
-### 現在のURLを新しいタブで開く(セッションの複製はできません)
-```javascript
-/**
- * @name タブを複製する
- */ 
-SimpleGesture.open(location.href);
 ```
 
 ## 一般

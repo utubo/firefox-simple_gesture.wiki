@@ -11,20 +11,6 @@ if (q) {
 }
 ```
 
-### Open target link ~~in background~~
-```javascript
-/**
- * @name Open in bg
- */
-let target = SimpleGesture.target;
-while (target && !target.href) {
-  target = target.parentNode;
-}
-if (target) {
-  SimpleGesture.open(target.href, { active: false });
-}
-```
-
 ### Show URL and open target link in current tab.
 ```javascript
 /**
@@ -38,14 +24,6 @@ for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
     break;
   }
 }
-```
-
-### Duplicate current tab. (Webextentions can't duplacted session.)
-```javascript
-/**
- * @name Duplicate current tab
- */ 
-SimpleGesture.open(location.href);
 ```
 
 ## Common

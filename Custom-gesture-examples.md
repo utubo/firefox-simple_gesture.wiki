@@ -111,17 +111,19 @@ if (window._SGMT_) {
 /** @name Scroll down 1 paper */
 let t = SimpleGesture.target;
 while (t) {
-  if (
-    1 <= Math.abs(t.scrollHeight - t.clientHeight - t.scrollTop) && (
-    t.tagName === 'TEXTAREA' ||
-    window.getComputedStyle(t).overflowY === 'auto' ||
-    window.getComputedStyle(t).overflowY === 'scroll' ||
-  )) {
-    break;
-  }
+  try {
+    if (
+      1 <= Math.abs(t.scrollHeight - t.clientHeight - t.scrollTop) && (
+      t.tagName === 'TEXTAREA' ||
+      window.getComputedStyle(t).overflowY === 'auto' ||
+      window.getComputedStyle(t).overflowY === 'scroll' ||
+    )) {
+      break;
+    }
+  } catch {}
   t = t.parentNode;
 }
-t = t || window;
+t = t || document.scrollingElement;
 t.scrollBy({ top: t.clientWidth * 1.4142, behavior: 'smooth' });
 ```
 
@@ -130,12 +132,14 @@ t.scrollBy({ top: t.clientWidth * 1.4142, behavior: 'smooth' });
 /** @name Scroll up 1 paper */
 let t = SimpleGesture.target;
 while (t) {
-  if (t.scrollTop && window.getComputedStyle(t).overflowY !== 'hidden') {
-    break;
-  }
+  try {
+    if (t.scrollTop && window.getComputedStyle(t).overflowY !== 'hidden') {
+      break;
+    }
+  } catch {}
   t = t.parentNode;
 }
-t = t || window;
+t = t || document.scrollingElement;
 t.scrollBy({ top: - t.clientWidth * 1.4142, behavior: 'smooth' });
 ```
 

@@ -112,9 +112,11 @@ if (window._SGMT_) {
 let t = SimpleGesture.target;
 while (t) {
   if (
-    1 <= Math.abs(t.scrollHeight - t.clientHeight - t.scrollTop) &&
-    window.getComputedStyle(t).overflowY !== 'hidden'
-  ) {
+    1 <= Math.abs(t.scrollHeight - t.clientHeight - t.scrollTop) && (
+    t.tagName === 'TEXTAREA' ||
+    window.getComputedStyle(t).overflowY === 'auto' ||
+    window.getComputedStyle(t).overflowY === 'scroll' ||
+  )) {
     break;
   }
   t = t.parentNode;

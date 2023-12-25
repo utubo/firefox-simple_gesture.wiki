@@ -106,6 +106,38 @@ if (window._SGMT_) {
 }
 ```
 
+### Scroll down 1 paper
+```javascript
+/** @name Scroll down 1 paper */
+let t = SimpleGesture.target;
+while (t) {
+  if (
+    1 <= Math.abs(t.scrollHeight - t.clientHeight - t.scrollTop) &&
+    window.getComputedStyle(t).overflowY !== 'hidden'
+  ) {
+    break;
+  }
+  t = t.parentNode;
+}
+t = t || window;
+t.scrollBy({ top: t.clientWidth * 1.4142, behavior: 'smooth' });
+```
+
+### Scroll up 1 paper
+```javascript
+/** @name Scroll up 1 paper */
+let t = SimpleGesture.target;
+while (t) {
+  if (t.scrollTop && window.getComputedStyle(t).overflowY !== 'hidden') {
+    break;
+  }
+  t = t.parentNode;
+}
+t = t || window;
+t.scrollBy({ top: - t.clientWidth * 1.4142, behavior: 'smooth' });
+```
+
+
 ## Media
 
 ### Cancel Fullscreen (only media player)

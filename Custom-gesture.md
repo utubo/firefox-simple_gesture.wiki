@@ -11,15 +11,26 @@ You can use some API.<br>
 
 ## Basics
 ### @name Scroll down 1 paper
+```javascript
 /** @name Scroll down 1 paper */
-let t = SimpleGesture.target;                                                                    while (t) {
+let t = SimpleGesture.target;
+while (t) {
   if (
     1 <= Math.abs(t.scrollHeight - t.clientHeight - t.scrollTop) &&
     window.getComputedStyle(t).overflowY !== 'hidden'
   ) {
     break;
-  }                                                                                                t = t.parentNode;
-}                                                                                                t = t || window;                                                                                 t.scrollBy({ top: t.clientWidth * 1.4142, behavior: 'smooth' });                                                                                                                                  ### @name Scroll up 1 paper */                                                                   /** @name Scroll up 1 paper */                                                                   let t = SimpleGesture.target;
+  }
+  t = t.parentNode;
+}
+t = t || window;
+t.scrollBy({ top: t.clientWidth * 1.4142, behavior: 'smooth' });
+```
+
+### @name Scroll up 1 paper
+```javascript
+/** @name Scroll up 1 paper */
+let t = SimpleGesture.target;
 while (t) {
   if (t.scrollTop && window.getComputedStyle(t).overflowY !== 'hidden') {
     break;
@@ -28,6 +39,7 @@ while (t) {
 }
 t = t || window;
 t.scrollBy({ top: - t.clientWidth * 1.4142, behavior: 'smooth' });
+```
 
 ### Input keyword and open google in a new tab
 ```javascript

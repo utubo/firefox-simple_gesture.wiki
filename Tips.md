@@ -1,4 +1,5 @@
 [[jp]](./Tips-[jp])
+***
 
 # Tips of the settings
 ## How to set the opacity of the background color of the command.

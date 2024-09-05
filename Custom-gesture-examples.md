@@ -15,14 +15,16 @@ if (q) {
 ```javascript
 /**
  * @name Confirm URL
- */ 
-for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
+ */
+let target = SimpleGesture.target; 
+while (t) {
   if (target.href) {
     if (confirm('Are you sure you want to open this URL?\n' + target.href)) {
       location.href = target.href;
     }
     break;
   }
+  target = target.parentNode;
 }
 ```
 

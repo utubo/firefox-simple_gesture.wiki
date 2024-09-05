@@ -17,13 +17,15 @@ if (q) {
 /**
  * @name リンクのURLを確認
  */
-for (let target = SimpleGesture.target; !!target; target = target.parentNode) {
+let target = SimpleGesture.target;
+for (target) {
   if (target.href) {
     if (confirm('このURLを開きますか?\n' + target.href)) {
       location.href = target.href;
     }
     break;
   }
+  target = target.parentNode;
 }
 ```
 

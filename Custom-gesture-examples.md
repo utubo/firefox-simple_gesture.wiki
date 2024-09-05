@@ -17,7 +17,7 @@ if (q) {
  * @name Confirm URL
  */
 let target = SimpleGesture.target; 
-while (t) {
+while (target) {
   if (target.href) {
     if (confirm('Are you sure you want to open this URL?\n' + target.href)) {
       location.href = target.href;

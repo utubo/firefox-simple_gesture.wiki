@@ -12,6 +12,7 @@ SimpleGesture.open(url, options);
 #### `options` (Optional)
  * inNewTab ... boolean. Open url in a new tab.  (Optional, Default value is true.)
  * active ... boolean. Whether the tab should be active.  (Optional, Default value is true.)
+ * discarded ... boolean. The tab's content is loaded when the tab is activated. (Optional, Default value is false.)
  * code ... string. Javascript to inject, as a text string. (Optional)
 
 ### Examples

@@ -1,5 +1,9 @@
 # カスタムジェスチャ Javascriptの例
 
+※カスタムジェスチャの投稿ページを[Discussions](https://github.com/utubo/firefox-simple_gesture/discussions/categories/customgestures)に作成しました
+
+それはそれとして、日本語版としてこのページは残しておきます
+
 ## タブ関係
 ### 入力した文字列をgoogleで検索する
 ```javascript
